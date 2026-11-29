@@ -4,7 +4,7 @@
   "role": "Senior Engineer",
   "organization": "Huawei",
   "location": "Shanghai, China",
-  "headline": "Coding Agent Harness & Post-Training",
+  "headline": "Coding Agent Training Data & Harness",
   "identity": "Senior Engineer at Huawei, Shanghai, China.",
   "summary": "Hi, I’m Junming Cao (曹峻铭), and I also go by James. I build training data infrastructure and execution and verification harnesses for coding agents. Right now I’m matching large-scale user–agent trajectories with curated GitHub repositories to synthesise tasks for mid- and post-training.",
   "featuredProjects": [
