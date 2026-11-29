@@ -1,0 +1,107 @@
+---
+import Layout from "@/layouts/Layout.astro";
+---
+
+<Layout
+  title="Now"
+  description="What Junming Cao is building right now, where he is heading next, and the open questions on coding agents and training data infrastructure he would like to compare notes on."
+  narrow
+>
+  <header class="page-heading">
+    <p class="eyebrow">Updated November 29, 2026 · Shanghai, China</p>
+    <h1>Now</h1>
+    <p>
+      What I’m building right now, where I’m heading next, and what I’d love to
+      compare notes on.
+    </p>
+  </header>
+
+  <article class="prose">
+    <h2>What I’m building</h2>
+    <p>
+      I’m building general-purpose training data infrastructure from real
+      user–agent trajectories. Day to day, that means designing a
+      multi-dimensional trajectory tagging schema (domain, action type,
+      interaction type, query value, and trajectory quality) to analyse and tag
+      roughly 50K traces a day, alongside profiling curated GitHub repositories
+      so real traces can be matched with relevant repos to synthesise tasks for
+      mid- and post-training.
+    </p>
+    <p>
+      More details are on my <a href="/projects/trajectory-data-infra/"
+        >Real-User Trajectory Training Data Infrastructure</a
+      > and <a href="/projects/post-training/"
+        >Trajectory-Driven Post-Training Data Synthesis &amp; Evaluation</a
+      > project pages.
+    </p>
+
+    <h2>Where I’ll be</h2>
+    <p>
+      I’ll be attending <a href="https://neurips.cc/Conferences/2026"
+        >NeurIPS 2026</a
+      > in Sydney in December 2026. If you’re working on coding agents, agentic training
+      data infrastructure, or post-training, I’d be glad to grab a coffee. Reach out
+      by <a href="mailto:junmingcao@foxmail.com">email</a> or on
+      <a href="https://www.linkedin.com/in/junming-cao-520570116/">LinkedIn</a>.
+    </p>
+
+    <h2 id="questions">What I’d love to compare notes on</h2>
+
+    <h3>Using real user trajectories at scale</h3>
+    <ul>
+      <li>
+        How to continuously build and update trustworthy, scenario-specific
+        benchmarks from user traces.
+      </li>
+      <li>
+        How to scale executable environments and training tasks (for
+        mid-training or post-training) directly from trajectory data.
+      </li>
+    </ul>
+
+    <h3>The future of coding agent harnesses</h3>
+    <ul>
+      <li>
+        How to accumulate, verify, and update an agent’s knowledge base so it
+        doesn’t go stale as codebases and models change.
+      </li>
+      <li>
+        How to identify and build the agent-native tools that a specific
+        scenario actually needs.
+      </li>
+      <li>
+        Purely from a harness perspective, how to keep evolving a harness with
+        stronger models so it doesn’t become useless or hold back model gains.
+      </li>
+    </ul>
+
+    <h3>Model training vs. harness engineering for AI application companies</h3>
+    <ul>
+      <li>
+        When to train your own model instead of building a stronger harness
+        around existing frontier models.
+      </li>
+      <li>
+        When investing in a harness, how to prioritize and sequence benchmark,
+        workflow, knowledge, and tools.
+      </li>
+    </ul>
+
+    <p>
+      Related writing: <a href="/writing/context-over-control/"
+        >Context Over Control: Rethinking What We Add to Agents</a
+      > and <a href="/writing/prompt-rules-runtime-enforcement/"
+        >Prompt Rules Need Runtime Enforcement</a
+      >.
+    </p>
+  </article>
+
+  <aside class="page-note">
+    <h2>About this page</h2>
+    <p>
+      This is a <a href="https://nownownow.com/about">now page</a>, inspired by
+      Derek Sivers. If you have thoughts on any of the questions above, feel
+      free to <a href="mailto:junmingcao@foxmail.com">email me</a>.
+    </p>
+  </aside>
+</Layout>

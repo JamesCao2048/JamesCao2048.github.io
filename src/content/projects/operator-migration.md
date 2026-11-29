@@ -3,9 +3,9 @@ title: Agent Harness for Ascend NPU Kernel Engineering
 description: Shared execution and verification infrastructure for coding agents that generate, debug, and migrate accelerator kernels.
 slug: operator-migration
 role: Architecture lead and core developer
-scope: Engineering · Huawei · Feb 2026–present
+scope: Engineering · Huawei · Feb 2026–Sep 2026
 featured: true
-order: 2
+order: 3
 lang: en
 draft: false
 evidenceLinks:

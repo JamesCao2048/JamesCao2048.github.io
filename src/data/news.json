@@ -3,21 +3,6 @@
     "date": "2026-10",
     "content": [
       {
-        "text": "I’ll be attending the "
-      },
-      {
-        "text": "CANNBench Season 1 Meetup",
-        "url": "https://mp.weixin.qq.com/s/44OpeWGgXUQkScVgmFg0ZA"
-      },
-      {
-        "text": " in Nanjing on October 17, 2026, where our team, Cannbot Lingxi-Evo, will present our agent-based approach to kernel generation and optimization. We ranked #1 on the CANNBench A3 leaderboard for July–September 2026."
-      }
-    ]
-  },
-  {
-    "date": "2026-10",
-    "content": [
-      {
         "text": "I’ll be attending "
       },
       {
@@ -25,7 +10,14 @@
         "url": "https://neurips.cc/Conferences/2026"
       },
       {
-        "text": " in Sydney this December, and would love to meet fellow students, researchers, and engineers for a "
+        "text": " in Sydney this December, and would love to compare notes on "
+      },
+      {
+        "text": "the questions I’d like to discuss",
+        "url": "/now/#questions"
+      },
+      {
+        "text": " over a "
       },
       {
         "text": "coffee chat",
@@ -33,6 +25,21 @@
       },
       {
         "text": "."
+      }
+    ]
+  },
+  {
+    "date": "2026-10",
+    "content": [
+      {
+        "text": "I attended the "
+      },
+      {
+        "text": "CANNBench Season 1 Meetup",
+        "url": "https://mp.weixin.qq.com/s/44OpeWGgXUQkScVgmFg0ZA"
+      },
+      {
+        "text": " in Nanjing on October 17, 2026, where our team, Cannbot Lingxi-Evo, presented our agent-based approach to kernel generation and optimization. We ranked #1 on the CANNBench A3 leaderboard for July–September 2026."
       }
     ]
   },

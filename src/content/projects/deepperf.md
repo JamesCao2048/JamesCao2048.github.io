@@ -4,7 +4,7 @@ description: Studying real performance problems, building a reproducible benchma
 slug: deepperf
 role: First author
 scope: Research · ESEC/FSE 2022
-featured: true
+featured: false
 order: 4
 lang: en
 draft: false
