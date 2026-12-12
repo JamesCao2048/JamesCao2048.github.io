@@ -11,6 +11,10 @@ const projects = (await getProjects()).filter(p => p.data.featured);
 const writing = (await getWriting())
   .filter(p => p.data.lang === "en")
   .slice(0, 3);
+const serviceEntries = (process.env.PUBLISHED_SERVICE_ENTRIES ?? "")
+  .split(/\r?\n/)
+  .map(line => line.trim())
+  .filter(Boolean);
 ---
 
 <Layout>
@@ -111,4 +115,18 @@ const writing = (await getWriting())
     </ul>
   </section>
   <SelectedPublications />
+  {
+    serviceEntries.length > 0 && (
+      <section class="section" aria-labelledby="service">
+        <div class="section-heading">
+          <h2 id="service">Service</h2>
+        </div>
+        <ul class="list-disc space-y-1 text-[0.9rem]">
+          {serviceEntries.map(entry => (
+            <li>{entry}</li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 </Layout>
