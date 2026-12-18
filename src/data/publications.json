@@ -1,5 +1,21 @@
 [
   {
+    "id": "dont-regenerate-debug",
+    "title": "Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels",
+    "authors": "Yansong Sun, Shenxiu Wu, Siyuan Chen, Runlin Hou, Junhao Qiu, Junming Cao, Shudi Shao, Zhichao Lu, Qingfu Zhang",
+    "venue": "AAAI",
+    "year": 2027,
+    "role": "Co-author",
+    "selected": false,
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2608.02712"
+      }
+    ],
+    "highlights": []
+  },
+  {
     "id": "code-refinement",
     "title": "Exploring the Potential of ChatGPT in Automated Code Refinement: An Empirical Study",
     "authors": "Qi Guo, Junming Cao, Xiaofei Xie, Shangqing Liu, Xiaohong Li, Bihuan Chen, Xin Peng",

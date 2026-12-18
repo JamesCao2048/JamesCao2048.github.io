@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12",
+    "content": [
+      {
+        "text": "Our paper, "
+      },
+      {
+        "text": "Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels",
+        "url": "https://arxiv.org/abs/2608.02712"
+      },
+      {
+        "text": ", was accepted to AAAI 2027."
+      }
+    ]
+  },
+  {
     "date": "2026-10",
     "content": [
       {
